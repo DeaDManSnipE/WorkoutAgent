@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+.streamlit/
+data/knowledge.txt
+# If you want to keep your local RAG database private:
+chroma_db/
